@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17152f">
+  <title>Yıldız Tozu — Burçlar & Doğum Haritası</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="stars"></div>
+  <header class="nav">
+    <a class="brand" href="#"><span>✦</span> YILDIZ TOZU</a>
+    <nav><a href="#burclar">Burçlar</a><a href="#harita">Doğum haritası</a><a href="#rehber">Mini rehber</a></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow">✧ GÖKYÜZÜNDE KENDİ HİKÂYEN ✧</div>
+      <h1>Biraz yıldız,<br><em>biraz sen.</em></h1>
+      <p>Burçların sembolik dünyasını keşfet, günlük gökyüzü notunu oku ve doğum haritanın temel taşlarını tanı.</p>
+      <div class="hero-actions"><a class="btn primary" href="#burclar">Burcumu keşfet <span>↗</span></a><a class="btn ghost" href="#harita">Haritama bak</a></div>
+      <div class="orbit"><div class="planet">☾</div><span class="orbit-label">SUN · MOON · RISING</span></div>
+      <div class="hero-note">12 BURÇ <b>✦</b> 4 ELEMENT <b>✦</b> SINIRSIZ MERAK</div>
+    </section>
+
+    <section id="burclar" class="section">
+      <div class="section-head"><div><div class="eyebrow">01 / ZODYAK</div><h2>Burcunu bul</h2></div><p>Bir burç seç ve onun astrolojik<br>temalarını keşfet.</p></div>
+      <div class="zodiac-grid" id="zodiacGrid"></div>
+      <div class="reading-card" id="signReading" aria-live="polite">
+        <div class="reading-symbol">✧</div><div><small>YILDIZLARIN NOTU</small><h3>Bir burç seç</h3><p>Seçtiğin burcun kısa yorumunu burada göreceksin.</p></div>
+      </div>
+    </section>
+
+    <section id="harita" class="section chart-section">
+      <div class="section-head"><div><div class="eyebrow">02 / NATAL HARİTA</div><h2>Doğum haritanın<br>kapısını arala</h2></div><p>Doğum bilgilerini girerek Güneş burcunu<br>ve kişisel yorum başlangıcını gör.</p></div>
+      <div class="chart-layout">
+        <form id="birthForm" class="form-card">
+          <label>Doğum tarihin<input id="birthDate" type="date" required></label>
+          <label>Doğum saatin <span class="optional">biliyorsan</span><input id="birthTime" type="time"></label>
+          <label>Doğum yerin<input id="birthPlace" type="text" placeholder="Örn. Edirne" maxlength="70"></label>
+          <button class="btn primary full" type="submit">Yorumumu oluştur <span>✦</span></button>
+          <p class="form-hint">Bilgilerin bu sayfada, tarayıcında işlenir; bir yere gönderilmez.</p>
+        </form>
+        <div class="chart-result" id="chartResult">
+          <div class="wheel">☼<span>✧</span><b>✦</b></div>
+          <small>GÖKYÜZÜNÜN SANA ÖZEL NOTU</small>
+          <h3>Haritan burada şekillenecek</h3>
+          <p>Doğum tarihini eklediğinde Güneş burcunu ve başlangıç yorumunu göstereceğiz.</p>
+          <div class="big-three"><div><b>☉</b><span>Güneş</span><small>Öz benlik</small></div><div><b>☾</b><span>Ay</span><small>Duygular</small></div><div><b>↗</b><span>Yükselen</span><small>Dışa yansıma</small></div></div>
+        </div>
+      </div>
+      <p class="disclaimer">Not: Bu mini araç tam astronomik doğum haritası hesaplamaz. Ay burcu, yükselen, gezegen dereceleri ve evler için doğum tarihi, kesin saat, konum ve güvenilir astronomik hesaplama gerekir.</p>
+    </section>
+
+    <section class="daily">
+      <div><div class="eyebrow">03 / BUGÜNÜN ENERJİSİ</div><h2>Kendine küçük bir<br>gökyüzü molası ver.</h2><p>Bugünün notu: Her şeyi aynı anda çözmek zorunda değilsin. Bir adım seç, ona odaklan ve kendine alan aç.</p></div>
+      <div class="daily-art"><span>☾</span><b>✧</b><i>✦</i><small>GÜNÜN NOTU</small></div>
+    </section>
+
+    <section id="rehber" class="section guide">
+      <div class="eyebrow">04 / KÜÇÜK ASTROLOJİ SÖZLÜĞÜ</div><h2>Haritanın üç anahtarı</h2>
+      <div class="guide-grid">
+        <article><b>☉</b><h3>Güneş burcu</h3><p>Astrolojide temel kimlik, irade ve kendini ifade etme temalarıyla ilişkilendirilir.</p></article>
+        <article><b>☾</b><h3>Ay burcu</h3><p>Duygusal ihtiyaçlar, alışkanlıklar ve iç dünyayla ilişkilendirilir.</p></article>
+        <article><b>↗</b><h3>Yükselen</h3><p>Dünyaya yaklaşımın ve ilk izlenim temalarıyla ilişkilendirilir; doğum saati önemlidir.</p></article>
+      </div>
+    </section>
+  </main>
+  <footer><a class="brand" href="#"><span>✦</span> YILDIZ TOZU</a><p>Astroloji merak ve öz değerlendirme içindir; bilimsel bir kişilik testi veya kesin gelecek tahmini değildir.</p><small>© 2026 · Yıldız Tozu</small></footer>
+  <script src="script.js"></script>
+</body>
+</html>
